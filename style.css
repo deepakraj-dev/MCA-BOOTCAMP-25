@@ -1,0 +1,35 @@
+/* .list ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+     
+}
+.flip {
+    text-align: center;
+   
+    
+}
+.button{
+    margin-left: 44%;
+} */
+ .ul{
+    display: flex;justify-content: space-evenly;;list-style-type: none;height: 60px;text-align: center;
+   background-color:rgb(255, 165, 9) 
+}
+li>a{
+    text-decoration: none;
+}
+.ul1{
+    display: flex;justify-content: space-evenly;list-style-type: none;
+}
+#login :hover{ color: aliceblue;    
+}
+.gta{
+   height: 800px;    
+}
+.gta img{
+    height: 780px;
+    width:100%;
+    margin-left: 0px;
+}
+   
